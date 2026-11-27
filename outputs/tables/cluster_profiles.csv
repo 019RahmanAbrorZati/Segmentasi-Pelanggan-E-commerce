@@ -1,5 +1,5 @@
-prediction,SegmentName,Count,Percentage,Mean_Recency,Mean_Frequency,Mean_Monetary,DeskripsiKarakteristik
-0,At-Risk / Hibernating Customers,1092,25.17,246.63,1.58,628.91,Pelanggan tidak aktif dalam jangka waktu lama (>240 hari) dengan frekuensi dan nilai belanja rendah.
-1,Core Regular / Potential Loyalists,3232,74.5,41.54,4.82,2046.66,"Segmen mayoritas retail (74,5%) dengan keaktifan baru-baru ini (R=41 hari) dan nilai belanja reguler."
-2,Champions / Ultra High-Value VIPs,6,0.14,8.0,42.83,190808.54,Pelanggan korporat / VIP dengan akumulasi belanja tertinggi (rata-rata £190.808) dan retensi sangat tinggi.
-3,High-Frequency Bulk Retailers,8,0.18,6.75,120.5,55099.49,Pelanggan B2B dengan frekuensi pemesanan paling intensif (rata-rata 120 transaksi) dan nilai transaksi besar.
+prediction,SegmentName,Count,Percentage,Mean_Recency,Mean_Frequency,Mean_Monetary
+0,Hibernating / Low-Value Customers,1092,25.17,246.63,1.58,628.91
+1,Hibernating / Low-Value Customers,3232,74.5,41.54,4.82,2046.66
+2,Champions / High-Value Loyalists,6,0.14,8.0,42.83,190808.54
+3,Potential Loyalists,8,0.18,6.75,120.5,55099.49

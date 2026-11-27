@@ -241,7 +241,7 @@ def run_kmeans_pipeline(spark, rfm_csv_path, output_dir):
     print(f"\nSeluruh Pipeline MLlib K-Means selesai dalam {total_time:.2f} detik!")
 
 if __name__ == "__main__":
-    rfm_path = sys.argv[1] if len(sys.argv) > 1 else "/opt/project/data/rfm_data.csv"
+    rfm_path = sys.argv[1] if len(sys.argv) > 1 else "hdfs://namenode:8020/bigdata/online_retail/processed/rfm_data.csv"
     out_dir = sys.argv[2] if len(sys.argv) > 2 else "/opt/project/outputs"
     
     spark = init_spark()
