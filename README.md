@@ -1,12 +1,31 @@
 # Proyek Akhir Mata Kuliah Big Data
 ## Implementasi Algoritma K-Means pada Apache Spark untuk Segmentasi Pelanggan E-Commerce Berdasarkan Perilaku Transaksi Menggunakan Dataset Online Retail
 
-### Identitas Mahasiswa:
-* **Nama:** Rahman Abror Zati
-* **NIM:** 24051204019
-* **Kelas:** TIA 2024 (S1 Teknik Informatika)
-* **Mata Kuliah:** Big Data (Praktikum & Proyek Akhir)
-* **Dosen Pengampu / Program Studi:** S1 Teknik Informatika, Fakultas Teknik, Universitas Negeri Surabaya
+### Identitas Kelompok:
+**Kelompok 5 — Kelas TIA 2024**  
+* **Program Studi:** S1 Teknik Informatika, Fakultas Teknik, Universitas Negeri Surabaya  
+* **Mata Kuliah:** Big Data (Praktikum & Proyek Akhir)  
+* **Tahun Akademik:** 2026/2027  
+
+**Anggota Kelompok:**
+1. **Muhamad Fauzan** — NIM: 24051204013
+2. **Julian Esa Mahendra Putra** — NIM: 24051204018
+3. **Rahman Abror Zati** — NIM: 24051204019
+4. **Firmas Ferdiansya** — NIM: 24051204025
+5. **Hafizh Luqmanul Hakim** — NIM: 25051204447
+
+---
+
+### Pembagian Kontribusi Anggota Kelompok
+Berikut pembagian peran dan tanggung jawab anggota Kelompok 5 dalam pengerjaan proyek akhir ini:
+
+| No | Nama Anggota | NIM | Peran Utama | Rincian Tanggung Jawab & Kontribusi |
+| :---: | :--- | :---: | :--- | :--- |
+| 1 | **Muhamad Fauzan** | 24051204013 | *Data Preprocessing & Spark SQL* | Merancang pipeline pembersihan data bertingkat di Apache Spark, penanganan missing values dan anomali, kalkulasi `TotalPrice`, serta eksekusi 4 analisis eksploratif menggunakan Spark SQL. |
+| 2 | **Julian Esa Mahendra Putra** | 24051204018 | *Feature Engineering & RFM Modeling* | Menentukan tanggal referensi transaksi, merumuskan agregasi perilaku transaksi RFM (*Recency, Frequency, Monetary*) pada Spark DataFrame, serta pengujian konsistensi data RFM. |
+| 3 | **Rahman Abror Zati** | 24051204019 | *Infrastruktur Big Data & HDFS* | Setup dan orkestrasi klaster Docker (Hadoop HDFS 3.4.3 & Spark 3.5.6), otomasi konversi XLSX ke CSV, pengelolaan hak akses superuser `hadoop`, upload file ke HDFS (`hdfs dfs -put`), dan verifikasi klaster. |
+| 4 | **Firmas Ferdiansya** | 24051204025 | *Machine Learning & Spark MLlib* | Implementasi pipeline Spark MLlib (`VectorAssembler`, `StandardScaler`), evaluasi hyperparameter K-Means ($k=2$ s/d $8$) dengan WSSSE & Silhouette Score, pengujian eksperimen skalabilitas data, dan penentuan $k$ optimal. |
+| 5 | **Hafizh Luqmanul Hakim** | 25051204447 | *Visualisasi Data & Dokumentasi Ilmiah* | Pembuatan skrip visualisasi publikasi resolusi tinggi (300 DPI) di Matplotlib/Seaborn, penyusunan draf artikel ilmiah lengkap format akademik, perumusan interpretasi bisnis segmen klaster, dan README. |
 
 ---
 

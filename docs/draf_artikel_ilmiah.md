@@ -1,10 +1,16 @@
 # Implementasi Algoritma K-Means pada Apache Spark untuk Segmentasi Pelanggan E-Commerce Berdasarkan Perilaku Transaksi Menggunakan Dataset Online Retail
 
-**Penulis:** Rahman Abror Zati  
-**NIM:** 24051204019  
+**Penulis (Kelompok 5):**  
+1. Muhamad Fauzan (NIM: 24051204013)  
+2. Julian Esa Mahendra Putra (NIM: 24051204018)  
+3. Rahman Abror Zati (NIM: 24051204019)  
+4. Firmas Ferdiansya (NIM: 24051204025)  
+5. Hafizh Luqmanul Hakim (NIM: 25051204447)  
+
 **Program Studi:** S1 Teknik Informatika, Fakultas Teknik, Universitas Negeri Surabaya  
-**Mata Kuliah:** Big Data (Tugas Akhir / Final Project)  
-**Tahun:** 2026  
+**Kelas:** TIA 2024  
+**Mata Kuliah:** Big Data (Proyek Akhir / Final Project)  
+**Tahun Akademik:** 2026/2027  
 
 ---
 
