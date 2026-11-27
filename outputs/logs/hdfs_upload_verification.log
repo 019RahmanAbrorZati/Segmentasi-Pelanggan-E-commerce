@@ -1,0 +1,71 @@
+﻿=================================================================
+ BUKTI VERIFIKASI PENYIMPANAN DATASET PADA APACHE HADOOP HDFS
+ Waktu: 2026-11-28 00:42:13
+ Cluster: Apache Hadoop 3.4.3 (Docker)
+ HDFS URI: hdfs://namenode:8020/bigdata/online_retail/raw/online_retail.csv
+=================================================================
+
+--- 1. DAFTAR FILE HDFS (hdfs dfs -ls /bigdata/online_retail/raw) ---
+Found 1 items
+-rw-r--r--   1 hadoop supergroup   48581636 2026-11-27 17:41 /bigdata/online_retail/raw/online_retail.csv
+
+--- 2. UKURAN PENYIMPANAN HDFS (hdfs dfs -du -h /bigdata/online_retail/raw) ---
+46.3 M  46.3 M  /bigdata/online_retail/raw/online_retail.csv
+
+--- 3. CUPLIKAN 5 BARIS PERTAMA (hdfs dfs -cat | head -n 5) ---
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country
+536365,85123A,WHITE HANGING HEART T-LIGHT HOLDER,6,2010-12-01 08:26:00,2.55,17850.0,United Kingdom
+536365,71053,WHITE METAL LANTERN,6,2010-12-01 08:26:00,3.39,17850.0,United Kingdom
+536365,84406B,CREAM CUPID HEARTS COAT HANGER,8,2010-12-01 08:26:00,2.75,17850.0,United Kingdom
+536365,84029G,KNITTED UNION FLAG HOT WATER BOTTLE,6,2010-12-01 08:26:00,3.39,17850.0,United Kingdom
+docker : cat: Unable to write to output stream.
+At line:14 char:10
++ $out += (docker exec -u hadoop bigdata-namenode bash -c "hdfs dfs -ca ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (cat: Unable to write to output stream.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+--- 4. LAPORAN CLUSTER & KAPASITAS (hdfs dfsadmin -report) ---
+Configured Capacity: 1081101176832 (1006.85 GB)
+Present Capacity: 1018209797799 (948.28 GB)
+DFS Remaining: 1018160812032 (948.24 GB)
+DFS Used: 48985767 (46.72 MB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 172.20.0.3:9866 (bigdata-datanode.docker_bigdata-cluster-net)
+Hostname: datanode
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 48985767 (46.72 MB)
+Non DFS Used: 7899023705 (7.36 GB)
+DFS Remaining: 1018160812032 (948.24 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 94.18%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Fri Nov 27 17:42:25 UTC 2026
+Last Block Report: Fri Nov 27 17:39:58 UTC 2026
+Num of Blocks: 1
+
+

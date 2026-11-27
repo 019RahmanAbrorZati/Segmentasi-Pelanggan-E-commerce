@@ -1,0 +1,4 @@
+Tahap Pembersihan,Jumlah Awal,Baris Terhapus,Persentase Dihapus (%),Jumlah Akhir
+1. Null CustomerID / Empty Description,541909,135080,24.926694334288598,406829
+2. Duplikasi Transaksi (dropDuplicates),406829,5225,1.284323388942283,401604
+"3. Transaksi Batal / Negatif (Qty<=0, Price<=0, C*)",401604,8912,2.2191014033724765,392692
